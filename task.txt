@@ -1,0 +1,1103 @@
+# WorkSaathi — Your Local Service Partner
+
+## 1. Project Overview
+
+Act as a senior frontend software engineer, UI/UX designer, and product architect.
+
+Build a complete, production-quality, fully responsive, frontend-only web application named **WorkSaathi**, inspired by the Urban Company website.
+
+Reference website: https://www.urbancompany.com/
+
+WorkSaathi is a hyperlocal home services and workforce booking platform exclusively designed for **Rampur, Uttar Pradesh, India — 244901** and supported surrounding localities within Rampur city.
+
+The platform connects local residents and shop owners with skilled professionals, service providers, and temporary or long-term shop staff.
+
+This application is being developed as a final-year college project. However, its design, functionality, architecture, and user experience must resemble a real-world commercial application rather than a basic academic project.
+
+**Tagline:** Trusted Local Services, Just a Click Away.
+
+**Secondary tagline:** Apne Shehar Mein, Apne Logon Ke Saath.
+
+---
+
+## 2. Technology Stack
+
+Use the following technologies:
+
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS
+- shadcn/ui
+- Zustand with persistence middleware
+- React Router DOM
+- React Hook Form
+- Zod
+- Lucide React Icons
+- Framer Motion
+- Sonner for toast notifications
+- date-fns
+- Browser LocalStorage
+
+Use strict TypeScript, reusable components, modular architecture, and clean coding practices.
+
+### Strict Technical Restrictions
+
+- Frontend-only application.
+- No backend server.
+- No external database.
+- No MongoDB, Firebase, Supabase, or PostgreSQL.
+- No backend APIs.
+- No real authentication provider.
+- No payment gateway.
+- No paid third-party services.
+- All application data must persist using LocalStorage.
+- The entire application must be deployable on Vercel or Netlify as a static frontend application.
+
+---
+
+## 3. UI/UX Design Requirements
+
+Closely replicate the overall layout, visual hierarchy, navigation, and booking experience of Urban Company.
+
+Use original WorkSaathi branding instead of copying Urban Company's logo or proprietary assets.
+
+### Design System
+
+- Primary background: #FFFFFF
+- Secondary background: #F7F7F8
+- Primary text: #171717
+- Secondary text: #6B7280
+- Brand color: #6D28D9
+- Light brand background: #F5F3FF
+- Success color: #16A34A
+- Border color: #E5E7EB
+- Font: Inter or Manrope
+- Border radius: 8–16px
+- Subtle shadows
+- Consistent spacing
+- Minimal and premium visual styling
+
+### Design Principles
+
+- Urban Company-inspired service marketplace experience.
+- Clean, modern, professional interface.
+- High-quality photographs of Indian service professionals.
+- Relevant images for every service category.
+- Avoid excessive gradients and glassmorphism.
+- Avoid unnecessary animations.
+- Use subtle hover effects and smooth transitions.
+- Avoid generic AI-generated dashboard aesthetics.
+- Maintain consistent visual hierarchy.
+- Ensure excellent mobile, tablet, and desktop responsiveness.
+- Include skeleton loaders where appropriate.
+- Include accessible dialogs, drawers, dropdowns, and forms.
+- Use proper empty states and error states.
+- No broken images or placeholder Lorem Ipsum content.
+
+---
+
+## 4. User Roles
+
+Implement three user roles.
+
+### A. Customer
+
+Customers should be able to:
+
+- Register and log in.
+- Create and manage their profiles.
+- Browse service categories.
+- Search available services.
+- View service details.
+- Add services to their cart.
+- Select their preferred date and time.
+- Save multiple addresses.
+- Book services.
+- View booking history.
+- Track simulated booking status.
+- Cancel or reschedule bookings.
+- Add services to favourites.
+- Submit ratings and reviews after service completion.
+- Pay cash after service completion.
+
+### B. Shop Owner
+
+Shop owners should be able to:
+
+- Create a business profile.
+- Add shop information.
+- Browse available workers.
+- Filter workers based on skills and availability.
+- Hire temporary or long-term shop staff.
+- Select working hours.
+- Select employment duration.
+- Specify job responsibilities.
+- Submit hiring requests.
+- View hiring history.
+- Cancel hiring requests.
+- Contact workers through clearly labelled demo contact information.
+
+### C. Administrator
+
+Create a frontend-only administrative dashboard where administrators can:
+
+- View application statistics.
+- View and manage customers.
+- View shop owners.
+- Manage services.
+- Manage service categories.
+- Manage service professionals.
+- Manage shop workers.
+- Manage bookings.
+- Manage hiring requests.
+- Update booking statuses.
+- Manage reviews.
+- View simulated revenue reports.
+- Export records as CSV.
+- Reset application demo data with confirmation.
+
+All administrative operations must update LocalStorage.
+
+---
+
+## 5. Homepage Design
+
+Build a visually rich Urban Company-inspired homepage.
+
+### Navigation Bar
+
+Include:
+
+- WorkSaathi logo.
+- Location selector displaying Rampur, Uttar Pradesh.
+- Global service search bar.
+- Home Services link.
+- Hire Staff link.
+- My Bookings link.
+- Shopping cart with item count.
+- Login/Register button.
+- User profile dropdown after login.
+
+Make the navigation bar responsive and sticky.
+
+### Hero Section
+
+Use a two-column desktop layout.
+
+Left section:
+
+- Heading: “Home services at your doorstep”
+- Subheading: “Trusted professionals for every need in Rampur.”
+- Service category selection grid.
+- Service discovery search.
+- Book Now call-to-action.
+
+Right section:
+
+- Premium photographic collage featuring an electrician, plumber, cleaner, carpenter, and appliance repair technician.
+- Clean image composition inspired by Urban Company.
+
+Add a small trust section displaying clearly labelled demo statistics.
+
+### Additional Homepage Sections
+
+Include:
+
+1. Promotional banner carousel.
+2. Explore All Services.
+3. Most Booked Services.
+4. Recommended Services.
+5. Cleaning and Home Maintenance.
+6. Electrician, Plumber and Carpenter.
+7. Appliance Repair Services.
+8. Hire Staff for Your Shop.
+9. Available Local Professionals.
+10. How WorkSaathi Works.
+11. Why Choose WorkSaathi.
+12. Customer Testimonials.
+13. Areas We Serve.
+14. Frequently Asked Questions.
+15. Footer.
+
+Every homepage section must contain functional navigation and meaningful content.
+
+---
+
+## 6. Service Categories and Seed Data
+
+Create a minimum of **120 unique, realistically priced services** distributed across the following categories.
+
+| Category | Minimum Services |
+|---|---:|
+| Plumbing | 15 |
+| Electrical Services | 15 |
+| Home Cleaning | 15 |
+| Appliance Repair | 20 |
+| Carpentry | 15 |
+| Painting and Waterproofing | 10 |
+| Pest Control | 10 |
+| Home Maintenance | 10 |
+| Home Installation Services | 10 |
+| **Total** | **120** |
+
+### Plumbing Services
+
+Include services such as:
+
+- Tap repair
+- Tap installation
+- Pipe leakage repair
+- Toilet repair
+- Flush repair
+- Washbasin installation
+- Drain blockage removal
+- Water tank installation
+- Shower installation
+- Bathroom fitting
+- Kitchen sink repair
+- Motor installation
+- Water pipeline repair
+- Water pressure inspection
+- Bathroom leakage inspection
+
+### Electrical Services
+
+Include:
+
+- Ceiling fan installation
+- Fan repair
+- Switchboard repair
+- Socket installation
+- Light installation
+- LED installation
+- MCB replacement
+- Inverter installation
+- Wiring inspection
+- Doorbell installation
+- Exhaust fan installation
+- Decorative light installation
+- Electrical fault detection
+- Power socket repair
+- Electrical consultation
+
+### Cleaning Services
+
+Include:
+
+- Bathroom deep cleaning
+- Kitchen deep cleaning
+- Full home cleaning
+- Sofa cleaning
+- Carpet cleaning
+- Balcony cleaning
+- Bedroom cleaning
+- Office cleaning
+- Shop cleaning
+- Water tank cleaning
+- Window cleaning
+- Floor scrubbing
+- Mattress cleaning
+- Refrigerator cleaning
+- Post-construction cleaning
+
+### Appliance Repair Services
+
+Include AC, refrigerator, washing machine, television, geyser, microwave, mixer grinder, cooler, chimney, water purifier, and other household appliance repair services.
+
+### Carpentry Services
+
+Include furniture repair, door repair, wardrobe repair, lock installation, furniture assembly, wooden shelf installation, bed repair, and other carpentry services.
+
+Generate the remaining services with meaningful, unique descriptions.
+
+### Service Data Model
+
+Every service must contain:
+
+- Unique ID
+- Service name
+- Slug
+- Category ID
+- Subcategory
+- Short description
+- Detailed description
+- Original price
+- Discounted price, if applicable
+- Estimated duration
+- Average rating
+- Review count
+- Service image
+- Included work
+- Excluded work
+- Service instructions
+- Warranty information, where applicable
+- Popularity flag
+- Availability status
+
+All prices must be displayed in Indian Rupees.
+
+Use realistic illustrative pricing appropriate for a city like Rampur. Clearly distinguish starting prices, inspection charges, labour charges, and material costs.
+
+---
+
+## 7. Service Listing Page
+
+Create a dedicated service discovery page.
+
+Include:
+
+- Category sidebar.
+- Breadcrumb navigation.
+- Search functionality.
+- Category filters.
+- Price range filter.
+- Rating filter.
+- Availability filter.
+- Sorting by popularity.
+- Sorting by price.
+- Sorting by rating.
+- Responsive service card grid.
+- Results count.
+- Clear filters button.
+
+### Service Cards
+
+Every card should display:
+
+- Service photograph.
+- Service name.
+- Rating and review count.
+- Starting price.
+- Estimated duration.
+- Short description.
+- Favourite button.
+- View Details button.
+- Add to Cart button.
+
+All filters and sorting operations must function using actual seeded data.
+
+---
+
+## 8. Service Details Page
+
+Create a detailed page for every service.
+
+Include:
+
+- Service image gallery.
+- Service title.
+- Service description.
+- Ratings and reviews.
+- Price breakdown.
+- Estimated completion time.
+- Service inclusions.
+- Service exclusions.
+- Step-by-step work process.
+- Safety information.
+- Available professionals.
+- Customer reviews.
+- Frequently asked questions.
+- Related services.
+- Sticky booking summary.
+- Add to Cart button.
+- Book Now button.
+
+Use Urban Company-inspired booking panels and side drawers.
+
+---
+
+## 9. Shopping Cart and Booking System
+
+Implement a fully functional shopping cart.
+
+Users must be able to:
+
+- Add multiple services.
+- Remove services.
+- Increase or decrease quantities where applicable.
+- View service charges.
+- View discounts.
+- View the total payable amount.
+- Continue browsing.
+- Proceed to checkout.
+
+### Booking Workflow
+
+Implement the following multi-step checkout process:
+
+Step 1: Select services.
+
+Step 2: Review cart.
+
+Step 3: Login or register.
+
+Step 4: Select or add service address.
+
+Step 5: Select available booking date.
+
+Step 6: Select preferred time slot.
+
+Step 7: Add optional service instructions.
+
+Step 8: Review booking details.
+
+Step 9: Select Cash After Service.
+
+Step 10: Confirm booking.
+
+Step 11: Display booking confirmation with a unique booking ID.
+
+### Booking Statuses
+
+- Pending
+- Confirmed
+- Professional Assigned
+- On the Way
+- In Progress
+- Completed
+- Cancelled
+
+Booking status changes must be managed through the simulated admin dashboard.
+
+Store all booking information permanently in LocalStorage until the user clears browser data.
+
+Prevent past-date bookings and invalid time slots.
+
+---
+
+## 10. Payment System
+
+WorkSaathi must support only one payment method.
+
+**Cash After Service**
+
+Do not integrate:
+
+- UPI
+- Debit cards
+- Credit cards
+- Razorpay
+- Stripe
+- PayPal
+- Online banking
+- Wallets
+
+The payment section should clearly state:
+
+“Pay your service professional in cash after the work is successfully completed.”
+
+Payment statuses:
+
+- Unpaid
+- Paid
+- Cancelled
+
+New bookings must have an Unpaid payment status.
+
+The administrator can mark a completed booking as Paid.
+
+Generate a printable service receipt after payment confirmation.
+
+---
+
+## 11. Shop Staff Hiring Module
+
+Create a dedicated module called:
+
+**WorkSaathi for Business**
+
+This module allows local shop owners and small businesses in Rampur to find and hire workers.
+
+### Worker Categories
+
+Include:
+
+- Shop Helper
+- Sales Assistant
+- Cashier
+- Storekeeper
+- Packing Assistant
+- Delivery Assistant
+- Inventory Assistant
+- Office Assistant
+- Computer Operator
+- Data Entry Operator
+- Receptionist
+- Restaurant Helper
+- Kitchen Assistant
+- Cleaning Staff
+- Security Guard
+- Warehouse Helper
+
+### Hiring Types
+
+- Hourly
+- Half-day
+- Full-day
+- Weekly
+- Monthly
+- Temporary
+- Part-time
+- Full-time
+
+### Worker Listing Cards
+
+Each worker profile should contain:
+
+- Profile photograph
+- Full name
+- Skills
+- Work experience
+- Locality
+- Languages
+- Availability
+- Preferred work type
+- Expected wages
+- Rating
+- Review count
+- Short biography
+- Demo verification status
+- View Profile button
+- Hire Now button
+
+Create a minimum of 30 fictional worker profiles.
+
+### Staff Hiring Form
+
+Collect:
+
+- Shop name
+- Business type
+- Shop address
+- Owner name
+- Contact number
+- Required worker category
+- Number of workers
+- Hiring type
+- Start date
+- End date, where applicable
+- Working hours
+- Working days
+- Proposed wages
+- Job responsibilities
+- Additional instructions
+
+### Hiring Statuses
+
+- Requested
+- Under Review
+- Accepted
+- Worker Assigned
+- Active
+- Completed
+- Cancelled
+
+Store all hiring requests in LocalStorage.
+
+Hiring must be represented as a request and agreement workflow rather than an instant guaranteed employment confirmation.
+
+All worker wages must be settled directly in cash according to the agreed payment schedule.
+
+---
+
+## 12. Authentication and User Profiles
+
+Implement simulated frontend-only authentication.
+
+### Registration Form
+
+Collect:
+
+- Full name
+- Email address
+- Mobile number
+- Password
+- Confirm password
+- Account type: Customer or Shop Owner
+- Agreement to terms and conditions
+
+### Login
+
+Support login using:
+
+- Email and password
+- Mobile number and password
+
+### Authentication Features
+
+- Form validation using Zod.
+- Unique email and phone validation.
+- Password visibility toggle.
+- Demo session persistence.
+- Protected routes.
+- Role-based navigation.
+- Logout functionality.
+- Simulated password reset.
+- Automatic redirection after login.
+- Demo account login shortcuts.
+
+Do not store real sensitive information or plaintext passwords. Use fictional demo credentials and locally hashed demo passwords where appropriate.
+
+Clearly mention in the README that LocalStorage authentication is for demonstration only and is not production-grade security.
+
+### User Profile Page
+
+Include:
+
+- Profile photograph
+- Full name
+- Email address
+- Mobile number
+- Saved addresses
+- Favourite services
+- Booking history
+- Hiring requests, if applicable
+- Profile editing
+- Notification preferences
+- Account settings
+- Logout button
+
+---
+
+## 13. Rampur Location Restrictions
+
+This application must exclusively serve Rampur, Uttar Pradesh.
+
+Do not allow bookings in other cities.
+
+Preselect:
+
+- City: Rampur
+- State: Uttar Pradesh
+- Country: India
+- Default PIN code: 244901
+
+Create a configurable list of supported Rampur localities.
+
+Example localities:
+
+- Civil Lines
+- Shahabad Gate
+- Jwala Nagar
+- Ganj
+- Chowk
+- Meston Ganj
+- Nala Par
+- Topkhana
+- Panwaria
+- Modipur
+
+Treat these as initial demo service areas and keep them configurable.
+
+### Address Form
+
+Collect:
+
+- House or shop number
+- Building name
+- Street
+- Locality
+- Landmark
+- PIN code
+- Contact number
+- Address type: Home, Work, Shop, or Other
+
+Validate addresses against the configured service areas.
+
+When users attempt to enter an unsupported location, display:
+
+“WorkSaathi is currently available only in selected areas of Rampur. We hope to serve your area soon!”
+
+Do not integrate external maps or geolocation APIs.
+
+---
+
+## 14. Initial Dummy Data
+
+On the first application launch, automatically initialize meaningful demo data.
+
+| Entity | Minimum Records |
+|---|---:|
+| Service categories | 9 |
+| Services | 120 |
+| Customers | 20 |
+| Shop owners | 10 |
+| Administrators | 1 |
+| Service professionals | 40 |
+| Shop workers | 30 |
+| Service bookings | 50 |
+| Hiring requests | 20 |
+| Customer reviews | 150 |
+| Saved addresses | 30 |
+| Promotional banners | 5 |
+| FAQs | 20 |
+
+Use realistic fictional Indian names, localities, professional skills, service descriptions, prices, and reviews.
+
+Maintain valid relationships between entities.
+
+Every booking must reference an existing customer and service.
+
+Every review must reference an existing user and completed booking.
+
+Every hiring request must reference an existing shop owner and appropriate worker where assigned.
+
+Never use real personal information.
+
+Seed data must initialize only once. Reloading the application must not overwrite user-created or updated records.
+
+Provide a versioned seed-data migration mechanism.
+
+---
+
+## 15. LocalStorage Architecture
+
+Create a centralized LocalStorage data management layer.
+
+Use the following storage keys:
+
+- worksaathi_users
+- worksaathi_services
+- worksaathi_categories
+- worksaathi_professionals
+- worksaathi_workers
+- worksaathi_bookings
+- worksaathi_hiring_requests
+- worksaathi_reviews
+- worksaathi_addresses
+- worksaathi_cart
+- worksaathi_favourites
+- worksaathi_auth
+- worksaathi_notifications
+- worksaathi_settings
+- worksaathi_seed_version
+
+Implement reusable functions for:
+
+- Creating records
+- Reading records
+- Updating records
+- Deleting records
+- Filtering records
+- Searching records
+- Generating unique IDs
+- Validating relationships
+- Initializing demo data
+- Handling corrupted LocalStorage data
+- Resetting application data
+- Exporting data as JSON or CSV
+
+Use Zustand for global state management.
+
+Ensure synchronization between Zustand state and LocalStorage without maintaining inconsistent duplicate sources of truth.
+
+All user-created data must survive page refreshes.
+
+---
+
+## 16. Admin Dashboard
+
+Create a professional admin dashboard with a sidebar navigation layout.
+
+### Dashboard Statistics
+
+- Total registered customers
+- Total shop owners
+- Total services
+- Total professionals
+- Total workers
+- Total bookings
+- Pending bookings
+- Completed bookings
+- Cancelled bookings
+- Active hiring requests
+- Completed hiring requests
+- Total recorded cash payments
+- Average service rating
+
+### Dashboard Charts
+
+Use Recharts for:
+
+- Monthly booking trends
+- Bookings by category
+- Recorded cash payments
+- Booking status distribution
+- Most popular services
+- Hiring request trends
+
+All statistics and charts must be calculated dynamically from LocalStorage data.
+
+Do not display unrelated hardcoded dashboard values.
+
+### Management Pages
+
+Create functional CRUD interfaces for:
+
+- Users
+- Service categories
+- Services
+- Professionals
+- Workers
+- Bookings
+- Hiring requests
+- Reviews
+- Promotional banners
+
+Include searchable data tables, pagination, filters, confirmation dialogs, and CSV export.
+
+---
+
+## 17. Application Routes
+
+Implement the following routes:
+
+- `/`
+- `/services`
+- `/services/category/:slug`
+- `/services/:slug`
+- `/search`
+- `/cart`
+- `/checkout`
+- `/booking/success/:id`
+- `/login`
+- `/register`
+- `/forgot-password`
+- `/profile`
+- `/profile/addresses`
+- `/my-bookings`
+- `/my-bookings/:id`
+- `/favourites`
+- `/hire-staff`
+- `/hire-staff/:category`
+- `/workers/:id`
+- `/hire-staff/checkout`
+- `/my-hiring-requests`
+- `/business/profile`
+- `/about`
+- `/contact`
+- `/faq`
+- `/privacy-policy`
+- `/terms-and-conditions`
+- `/cancellation-policy`
+- `/admin`
+- `/admin/users`
+- `/admin/services`
+- `/admin/categories`
+- `/admin/professionals`
+- `/admin/workers`
+- `/admin/bookings`
+- `/admin/hiring-requests`
+- `/admin/reviews`
+- `/admin/settings`
+
+Also implement a custom 404 page.
+
+---
+
+## 18. Recommended Folder Architecture
+
+```text
+worksaathi/
+├── public/
+│   ├── images/
+│   ├── icons/
+│   └── logo.svg
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── ui/
+│   │   ├── common/
+│   │   ├── layout/
+│   │   ├── services/
+│   │   ├── booking/
+│   │   ├── workers/
+│   │   └── admin/
+│   ├── pages/
+│   │   ├── customer/
+│   │   ├── business/
+│   │   ├── auth/
+│   │   ├── public/
+│   │   └── admin/
+│   ├── stores/
+│   ├── hooks/
+│   ├── types/
+│   ├── schemas/
+│   ├── data/
+│   │   ├── services.ts
+│   │   ├── users.ts
+│   │   ├── workers.ts
+│   │   ├── professionals.ts
+│   │   ├── bookings.ts
+│   │   └── seed.ts
+│   ├── lib/
+│   │   ├── storage.ts
+│   │   ├── validation.ts
+│   │   └── utils.ts
+│   ├── routes/
+│   ├── constants/
+│   ├── App.tsx
+│   └── main.tsx
+├── package.json
+├── README.md
+├── tsconfig.json
+└── vite.config.ts
+```
+
+---
+
+## 19. Additional Features
+
+Implement the following features to improve the quality of the project:
+
+- Global live search with suggestions.
+- Recently viewed services.
+- Favourite services.
+- Recently booked services.
+- Book Again functionality.
+- Booking rescheduling.
+- Booking cancellation with reason.
+- Printable receipts.
+- Notification centre.
+- English and Hindi language toggle with actual translations.
+- Responsive mobile bottom navigation.
+- Back-to-top button.
+- Service recommendation based on booking history.
+- Professional availability indicator.
+- Interactive FAQ accordion.
+- Simulated contact and support forms.
+- Data export functionality.
+- Demo account switcher.
+- Application data reset option.
+- Custom loading, empty, success, and error states.
+
+---
+
+## 20. Demo Credentials
+
+Create easily accessible demo accounts.
+
+**Customer**
+
+Email: customer@worksaathi.example
+
+Password: Demo@123
+
+**Shop Owner**
+
+Email: business@worksaathi.example
+
+Password: Demo@123
+
+**Administrator**
+
+Email: admin@worksaathi.example
+
+Password: Admin@123
+
+Display demo login buttons on the login page so college examiners can quickly access all three modules.
+
+---
+
+## 21. Footer
+
+Include:
+
+### WorkSaathi
+
+- About Us
+- Our Services
+- How It Works
+- Hire Staff
+- Contact Us
+
+### Customer Support
+
+- Help Centre
+- FAQs
+- Cancellation Policy
+- Terms and Conditions
+- Privacy Policy
+
+### Service Areas
+
+- Rampur
+- Civil Lines
+- Jwala Nagar
+- Ganj
+- Other supported Rampur localities
+
+### Branding
+
+“Made for Rampur, Made for You.”
+
+“WorkSaathi is an independent academic demonstration project.”
+
+Add appropriate copyright information and social media icons. Do not include misleading or non-functional external links.
+
+---
+
+## 22. Quality Assurance and Acceptance Criteria
+
+Before completing development, verify the following:
+
+- All 120 services are present and searchable.
+- All demo users are initialized correctly.
+- Registration and login work.
+- Role-based route protection works as a frontend demonstration.
+- Service categories and filters work.
+- Shopping cart works.
+- Service booking workflow works from start to finish.
+- Cash payment is the only payment method.
+- Staff hiring requests work.
+- Booking cancellation and rescheduling work.
+- Admin CRUD operations work.
+- Dashboard statistics update dynamically.
+- All LocalStorage data survives page refreshes.
+- Duplicate seed data is not generated.
+- Invalid forms display appropriate errors.
+- Unsupported locations cannot complete checkout.
+- All navigation links function correctly.
+- No broken images.
+- No dead buttons.
+- No TypeScript errors.
+- No browser console errors.
+- No horizontal scrolling on mobile devices.
+- Production build completes successfully.
+
+---
+
+## 23. Final Development Instructions
+
+Do not deliver only a landing page, wireframe, static UI, or design prototype.
+
+Build the complete, interactive application with all specified pages, data models, reusable components, state management, business logic, validations, and seeded records.
+
+Use meaningful data instead of repetitive placeholder content.
+
+Maintain the design quality of a real-world service marketplace similar to Urban Company, but with independent WorkSaathi branding and a unique staff hiring module.
+
+Every button, form, search bar, filter, navigation link, modal, and booking action must work.
+
+Do not leave TODO comments or unfinished features.
+
+Include a comprehensive README containing:
+
+- Project introduction
+- Problem statement
+- Proposed solution
+- Project objectives
+- Technology stack
+- Application architecture
+- Module descriptions
+- Installation instructions
+- Demo credentials
+- LocalStorage data architecture
+- Application limitations
+- Deployment instructions
+- Future enhancement opportunities
+
+Run the TypeScript checks and production build before declaring the application complete.
+
+The final result should be a polished, fully functional, responsive, Urban Company-inspired service marketplace called **WorkSaathi**, exclusively designed for the people and businesses of Rampur, Uttar Pradesh.

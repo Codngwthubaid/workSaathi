@@ -1,0 +1,1438 @@
+====================================================================================
+WORKSAATHI — LOGIN DETAILS & SERVICE CATALOGUE
+Rampur, Uttar Pradesh | Frontend-only local services & staff hiring marketplace
+====================================================================================
+
+Generated from the application seed data on 08 December 2026.
+
+------------------------------------------------------------------------------------
+1. APPLICATION SUMMARY
+------------------------------------------------------------------------------------
+Application name : WorkSaathi
+Tagline          : Trusted Local Services, Just a Click Away.
+City             : Rampur, Uttar Pradesh, India
+Service pincodes : 244901, 244921, 244922
+Payment method   : Cash After Service (only option)
+Technology       : React + TypeScript + Vite + Tailwind CSS + Zustand + React Router
+Data storage     : Browser LocalStorage (no backend or external database)
+Project type     : Academic / portfolio demonstration project
+
+Supported Rampur localities:
+Civil Lines, Shahabad Gate, Jwala Nagar, Ganj, Chowk, Meston Ganj, Nala Par,
+Topkhana, Panwaria, Modipur, Ahmad Nagar, Bilaspur, Raza Nagar, Krishna Nagar
+
+Local development:
+  npm install
+  npm run dev
+  Production build: npm run build
+  Production preview: npm run preview
+
+------------------------------------------------------------------------------------
+2. DEMO LOGIN DETAILS
+------------------------------------------------------------------------------------
+Open the /login page, use a demo login button, or enter the credentials below.
+
+CUSTOMER ACCOUNT
+  Name     : Ayesha Khan (demo customer)
+  Email    : customer@worksaathi.example
+  Password : Demo@123
+  Access   : Home services, cart, checkout, bookings, favourites, addresses, profile
+
+SHOP OWNER ACCOUNT
+  Name     : Imran Qureshi (demo shop owner)
+  Email    : business@worksaathi.example
+  Password : Demo@123
+  Access   : Staff hiring, worker profiles, hiring requests, business profile
+
+ADMINISTRATOR ACCOUNT
+  Name     : Sameera Zaidi (demo administrator)
+  Email    : admin@worksaathi.example
+  Password : Admin@123
+  Access   : Full admin console at /admin — users, categories, services,
+             professionals, workers, bookings, hiring requests, reviews,
+             banners, settings, data export and demo reset
+
+Suggested demonstration path:
+  1. Sign in as the customer and explore services.
+  2. Save a favourite, add a service to the cart and complete checkout.
+  3. Open My Bookings to reschedule, cancel, review or print a receipt.
+  4. Sign in as the shop owner and post a staff hiring request.
+  5. Sign in as the administrator and manage bookings, hiring and banners.
+  6. Open Admin > Settings to validate data, export it or reset the demo.
+
+WARNING: These credentials are public by design. Never use real personal
+information or reuse these passwords for any real account.
+
+------------------------------------------------------------------------------------
+3. HOME SERVICE CATEGORIES (9 CATEGORIES)
+------------------------------------------------------------------------------------
+01. Plumbing
+    Slug       : plumbing
+    Services   : 16
+    Price range: ₹149 – ₹1,499
+    Description: Leak fixes, taps, toilets, tanks and complete pipeline care by local experts.
+
+02. Electrical Services
+    Slug       : electrical-services
+    Services   : 16
+    Price range: ₹199 – ₹1,299
+    Description: Fans, switches, wiring and safe electrical repairs for every home.
+
+03. Home Cleaning
+    Slug       : home-cleaning
+    Services   : 16
+    Price range: ₹349 – ₹3,999
+    Description: Deep cleaning for homes, kitchens, bathrooms, sofas and workspaces.
+
+04. Appliance Repair
+    Slug       : appliance-repair
+    Services   : 22
+    Price range: ₹199 – ₹2,199
+    Description: Trusted repair and maintenance for ACs, fridges, washing machines and more.
+
+05. Carpentry
+    Slug       : carpentry
+    Services   : 16
+    Price range: ₹199 – ₹799
+    Description: Furniture, doors, wardrobes and custom woodwork done with care.
+
+06. Painting & Waterproofing
+    Slug       : painting-waterproofing
+    Services   : 12
+    Price range: ₹799 – ₹14,999
+    Description: Fresh paint, texture finishes and reliable waterproofing solutions.
+
+07. Pest Control
+    Slug       : pest-control
+    Services   : 11
+    Price range: ₹299 – ₹3,999
+    Description: Safe, targeted treatment for cockroaches, termites, rodents and more.
+
+08. Home Maintenance
+    Slug       : home-maintenance
+    Services   : 12
+    Price range: ₹149 – ₹1,499
+    Description: Everyday handyman jobs, fixes and upkeep for a better-kept home.
+
+09. Home Installation Services
+    Slug       : home-installation-services
+    Services   : 12
+    Price range: ₹399 – ₹1,699
+    Description: Professional installation and setup for your home appliances and fixtures.
+
+------------------------------------------------------------------------------------
+4. COMPLETE SERVICE CATALOGUE (133 SERVICES)
+------------------------------------------------------------------------------------
+Every service below is available in the application and searchable from the
+storefront. Prices are demonstration values in Indian rupees (INR).
+
+------------------------------------------------------------------------------------
+CATEGORY 1 OF 9: PLUMBING — 16 SERVICES
+------------------------------------------------------------------------------------
+
+[001] Tap repair
+      Service ID : srv_plumb_001
+      Category   : Plumbing
+      Subcategory: Taps & Mixers
+      Price      : ₹149 (MRP ₹249, 40% off)
+      Duration   : 30–45 min
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: Stop drips, fix loose handles and restore smooth tap operation.
+
+[002] Tap installation
+      Service ID : srv_plumb_002
+      Category   : Plumbing
+      Subcategory: Taps & Mixers
+      Price      : ₹299 (MRP ₹449, 33% off)
+      Duration   : 45–60 min
+      Rating     : 4.5 / 5 | Popular | Available
+      Description: Professional fitting of a new basin, sink or pillar tap.
+
+[003] Pipe leakage repair
+      Service ID : srv_plumb_003
+      Category   : Plumbing
+      Subcategory: Leakage & Pipes
+      Price      : ₹399 (MRP ₹599, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.6 / 5 | Popular | Available
+      Description: Trace and seal accessible pipe leaks before they damage your home.
+
+[004] Toilet repair
+      Service ID : srv_plumb_004
+      Category   : Plumbing
+      Subcategory: Toilets & Flush
+      Price      : ₹349 (MRP ₹499, 30% off)
+      Duration   : 45–90 min
+      Rating     : 4.7 / 5 | Available
+      Description: Fix running, clogged or continuously leaking toilet systems.
+
+[005] Flush repair
+      Service ID : srv_plumb_005
+      Category   : Plumbing
+      Subcategory: Toilets & Flush
+      Price      : ₹299 (MRP ₹449, 33% off)
+      Duration   : 30–60 min
+      Rating     : 4.8 / 5 | Popular | Available
+      Description: Repair or replace faulty flush mechanisms and inlet valves.
+
+[006] Washbasin installation
+      Service ID : srv_plumb_006
+      Category   : Plumbing
+      Subcategory: Bathroom Fittings
+      Price      : ₹449 (MRP ₹699, 36% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.9 / 5 | Popular | Available
+      Description: Secure installation of a wall-hung or pedestal washbasin.
+
+[007] Drain blockage removal
+      Service ID : srv_plumb_007
+      Category   : Plumbing
+      Subcategory: Drains
+      Price      : ₹499 (MRP ₹749, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: Clear slow or blocked drains using professional tools.
+
+[008] Water tank installation
+      Service ID : srv_plumb_008
+      Category   : Plumbing
+      Subcategory: Tanks & Motors
+      Price      : ₹1,499 (MRP ₹1,999, 25% off)
+      Duration   : 3–4 hrs
+      Rating     : 4.5 / 5 | Available
+      Description: Placement and plumbing connection for overhead or ground tanks.
+
+[009] Shower installation
+      Service ID : srv_plumb_009
+      Category   : Plumbing
+      Subcategory: Bathroom Fittings
+      Price      : ₹499 (MRP ₹699, 29% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.6 / 5 | Available
+      Description: Install overhead, hand or rain shower fittings with leak testing.
+
+[010] Bathroom fitting service
+      Service ID : srv_plumb_010
+      Category   : Plumbing
+      Subcategory: Bathroom Fittings
+      Price      : ₹799 (MRP ₹1,099, 27% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.7 / 5 | Available
+      Description: Handyman support for multiple small bathroom fittings in one visit.
+
+[011] Kitchen sink repair
+      Service ID : srv_plumb_011
+      Category   : Plumbing
+      Subcategory: Kitchen Plumbing
+      Price      : ₹349 (MRP ₹499, 30% off)
+      Duration   : 45–90 min
+      Rating     : 4.8 / 5 | Popular | Available
+      Description: Fix sink leaks, blocked drains and loose kitchen taps.
+
+[012] Water motor installation
+      Service ID : srv_plumb_012
+      Category   : Plumbing
+      Subcategory: Tanks & Motors
+      Price      : ₹599 (MRP ₹899, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.9 / 5 | Popular | Available
+      Description: Install or reconnect a domestic water motor with safe plumbing.
+
+[013] Water pipeline repair
+      Service ID : srv_plumb_013
+      Category   : Plumbing
+      Subcategory: Leakage & Pipes
+      Price      : ₹799 (MRP ₹1,199, 33% off)
+      Duration   : 2–4 hrs
+      Rating     : 4.4 / 5 | Available
+      Description: Repair exposed water supply lines for a reliable, leak-free flow.
+
+[014] Water pressure inspection
+      Service ID : srv_plumb_014
+      Category   : Plumbing
+      Subcategory: Inspection
+      Price      : ₹199 (MRP ₹299, 33% off)
+      Duration   : 30–45 min
+      Rating     : 4.5 / 5 | Available
+      Description: Diagnose low pressure and receive a clear, itemised repair estimate.
+
+[015] Bathroom leakage inspection
+      Service ID : srv_plumb_015
+      Category   : Plumbing
+      Subcategory: Inspection
+      Price      : ₹249 (MRP ₹399, 38% off)
+      Duration   : 45–60 min
+      Rating     : 4.6 / 5 | Popular | Available
+      Description: Find the source of seepage and get practical next-step advice.
+
+[016] Geyser inlet-outlet fitting
+      Service ID : srv_plumb_016
+      Category   : Plumbing
+      Subcategory: Bathroom Fittings
+      Price      : ₹399 (MRP ₹599, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.7 / 5 | Available
+      Description: Connect geyser water lines safely with proper sealing.
+
+------------------------------------------------------------------------------------
+CATEGORY 2 OF 9: ELECTRICAL SERVICES — 16 SERVICES
+------------------------------------------------------------------------------------
+
+[017] Ceiling fan installation
+      Service ID : srv_elec_001
+      Category   : Electrical Services
+      Subcategory: Fans
+      Price      : ₹349 (MRP ₹499, 30% off)
+      Duration   : 45–90 min
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: Secure ceiling fan fitting with regulator connection and testing.
+
+[018] Fan repair
+      Service ID : srv_elec_002
+      Category   : Electrical Services
+      Subcategory: Fans
+      Price      : ₹249 (MRP ₹399, 38% off)
+      Duration   : 30–60 min
+      Rating     : 4.5 / 5 | Popular | Available
+      Description: Fix noise, slow speed and capacitor-related fan problems.
+
+[019] Switchboard repair
+      Service ID : srv_elec_003
+      Category   : Electrical Services
+      Subcategory: Switches & Sockets
+      Price      : ₹249 (MRP ₹399, 38% off)
+      Duration   : 30–60 min
+      Rating     : 4.6 / 5 | Popular | Available
+      Description: Repair loose, sparking or unresponsive switchboards.
+
+[020] Socket installation
+      Service ID : srv_elec_004
+      Category   : Electrical Services
+      Subcategory: Switches & Sockets
+      Price      : ₹299 (MRP ₹449, 33% off)
+      Duration   : 45–60 min
+      Rating     : 4.7 / 5 | Available
+      Description: Add a new 3-pin power socket at an accessible wall point.
+
+[021] Light installation
+      Service ID : srv_elec_005
+      Category   : Electrical Services
+      Subcategory: Lighting
+      Price      : ₹199 (MRP ₹299, 33% off)
+      Duration   : 30–45 min
+      Rating     : 4.8 / 5 | Popular | Available
+      Description: Install ceiling, wall or pendant lights with safe wiring.
+
+[022] LED installation
+      Service ID : srv_elec_006
+      Category   : Electrical Services
+      Subcategory: Lighting
+      Price      : ₹249 (MRP ₹399, 38% off)
+      Duration   : 30–60 min
+      Rating     : 4.9 / 5 | Available
+      Description: Replace or install LED lights, strips and battens.
+
+[023] MCB replacement
+      Service ID : srv_elec_007
+      Category   : Electrical Services
+      Subcategory: Wiring & Safety
+      Price      : ₹399 (MRP ₹599, 33% off)
+      Duration   : 45–90 min
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: Replace a faulty miniature circuit breaker and test protection.
+
+[024] Inverter installation
+      Service ID : srv_elec_008
+      Category   : Electrical Services
+      Subcategory: Power Backup
+      Price      : ₹1,299 (MRP ₹1,799, 28% off)
+      Duration   : 3–4 hrs
+      Rating     : 4.5 / 5 | Available
+      Description: Connect an inverter and battery with proper load testing.
+
+[025] Wiring inspection
+      Service ID : srv_elec_009
+      Category   : Electrical Services
+      Subcategory: Wiring & Safety
+      Price      : ₹499 (MRP ₹749, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.6 / 5 | Available
+      Description: Check wiring safety, earthing and overload risk with a written summary.
+
+[026] Doorbell installation
+      Service ID : srv_elec_010
+      Category   : Electrical Services
+      Subcategory: Small Fittings
+      Price      : ₹249 (MRP ₹349, 29% off)
+      Duration   : 30–45 min
+      Rating     : 4.7 / 5 | Available
+      Description: Install a wired or battery doorbell at your preferred spot.
+
+[027] Exhaust fan installation
+      Service ID : srv_elec_011
+      Category   : Electrical Services
+      Subcategory: Fans
+      Price      : ₹399 (MRP ₹549, 27% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.8 / 5 | Popular | Available
+      Description: Fit a kitchen or bathroom exhaust fan with duct alignment.
+
+[028] Decorative light installation
+      Service ID : srv_elec_012
+      Category   : Electrical Services
+      Subcategory: Lighting
+      Price      : ₹599 (MRP ₹899, 33% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.9 / 5 | Available
+      Description: Install decorative string or accent lighting for an event.
+
+[029] Electrical fault detection
+      Service ID : srv_elec_013
+      Category   : Electrical Services
+      Subcategory: Inspection
+      Price      : ₹399 (MRP ₹599, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: Trace tripping, dead points and hidden electrical faults.
+
+[030] Power socket repair
+      Service ID : srv_elec_014
+      Category   : Electrical Services
+      Subcategory: Switches & Sockets
+      Price      : ₹199 (MRP ₹299, 33% off)
+      Duration   : 30–45 min
+      Rating     : 4.5 / 5 | Available
+      Description: Safe repair of loose or non-working power sockets.
+
+[031] Electrical consultation
+      Service ID : srv_elec_015
+      Category   : Electrical Services
+      Subcategory: Inspection
+      Price      : ₹299 (MRP ₹399, 25% off)
+      Duration   : 30–45 min
+      Rating     : 4.6 / 5 | Available
+      Description: Get expert advice for renovation, load or safety decisions.
+
+[032] Inverter battery servicing
+      Service ID : srv_elec_016
+      Category   : Electrical Services
+      Subcategory: Power Backup
+      Price      : ₹349 (MRP ₹499, 30% off)
+      Duration   : 45–60 min
+      Rating     : 4.7 / 5 | Available
+      Description: Clean terminals, check water levels and test battery health.
+
+------------------------------------------------------------------------------------
+CATEGORY 3 OF 9: HOME CLEANING — 16 SERVICES
+------------------------------------------------------------------------------------
+
+[033] Bathroom deep cleaning
+      Service ID : srv_clean_001
+      Category   : Home Cleaning
+      Subcategory: Deep Cleaning
+      Price      : ₹499 (MRP ₹699, 29% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: Descale tiles, taps, fittings and sanitise every bathroom surface.
+
+[034] Kitchen deep cleaning
+      Service ID : srv_clean_002
+      Category   : Home Cleaning
+      Subcategory: Deep Cleaning
+      Price      : ₹899 (MRP ₹1,299, 31% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.5 / 5 | Popular | Available
+      Description: Degrease counters, cabinets, tiles and cooking surfaces.
+
+[035] Full home cleaning
+      Service ID : srv_clean_003
+      Category   : Home Cleaning
+      Subcategory: Deep Cleaning
+      Price      : ₹2,499 (MRP ₹3,499, 29% off)
+      Duration   : 4–6 hrs
+      Rating     : 4.6 / 5 | Popular | Available
+      Description: A complete top-to-bottom clean for your 1BHK or 2BHK home.
+
+[036] Sofa cleaning
+      Service ID : srv_clean_004
+      Category   : Home Cleaning
+      Subcategory: Upholstery
+      Price      : ₹699 (MRP ₹999, 30% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.7 / 5 | Popular | Available
+      Description: Deep-clean one sofa set with fabric-safe shampoo and extraction.
+
+[037] Carpet cleaning
+      Service ID : srv_clean_005
+      Category   : Home Cleaning
+      Subcategory: Upholstery
+      Price      : ₹499 (MRP ₹799, 38% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.8 / 5 | Popular | Available
+      Description: Lift dirt, stains and odours from one standard carpet.
+
+[038] Balcony cleaning
+      Service ID : srv_clean_006
+      Category   : Home Cleaning
+      Subcategory: Deep Cleaning
+      Price      : ₹349 (MRP ₹499, 30% off)
+      Duration   : 45–90 min
+      Rating     : 4.9 / 5 | Available
+      Description: Scrub floors, railings and corners to refresh your balcony.
+
+[039] Bedroom cleaning
+      Service ID : srv_clean_007
+      Category   : Home Cleaning
+      Subcategory: Room Cleaning
+      Price      : ₹599 (MRP ₹849, 29% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.4 / 5 | Available
+      Description: Dust, vacuum and clean one bedroom including reachable surfaces.
+
+[040] Office cleaning
+      Service ID : srv_clean_008
+      Category   : Home Cleaning
+      Subcategory: Workspace Cleaning
+      Price      : ₹1,499 (MRP ₹1,999, 25% off)
+      Duration   : 3–4 hrs
+      Rating     : 4.5 / 5 | Available
+      Description: Professional cleaning for small offices and co-working spaces.
+
+[041] Shop cleaning
+      Service ID : srv_clean_009
+      Category   : Home Cleaning
+      Subcategory: Workspace Cleaning
+      Price      : ₹999 (MRP ₹1,499, 33% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.6 / 5 | Available
+      Description: Keep your shop customer-ready with deep floor and fixture cleaning.
+
+[042] Water tank cleaning
+      Service ID : srv_clean_010
+      Category   : Home Cleaning
+      Subcategory: Utility Cleaning
+      Price      : ₹799 (MRP ₹1,099, 27% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.7 / 5 | Popular | Available
+      Description: Drain, scrub and sanitise one domestic water storage tank.
+
+[043] Window cleaning
+      Service ID : srv_clean_011
+      Category   : Home Cleaning
+      Subcategory: Room Cleaning
+      Price      : ₹399 (MRP ₹599, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.8 / 5 | Available
+      Description: Streak-free cleaning for reachable interior and exterior windows.
+
+[044] Floor scrubbing
+      Service ID : srv_clean_012
+      Category   : Home Cleaning
+      Subcategory: Room Cleaning
+      Price      : ₹599 (MRP ₹899, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.9 / 5 | Available
+      Description: Machine-assisted scrubbing for one room or a small floor area.
+
+[045] Mattress cleaning
+      Service ID : srv_clean_013
+      Category   : Home Cleaning
+      Subcategory: Upholstery
+      Price      : ₹749 (MRP ₹999, 25% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: Remove dust mites, light stains and odours from one mattress.
+
+[046] Refrigerator cleaning
+      Service ID : srv_clean_014
+      Category   : Home Cleaning
+      Subcategory: Appliance Cleaning
+      Price      : ₹449 (MRP ₹649, 31% off)
+      Duration   : 45–90 min
+      Rating     : 4.5 / 5 | Available
+      Description: Deep-clean shelves, drawers and interior surfaces of your fridge.
+
+[047] Post-construction cleaning
+      Service ID : srv_clean_015
+      Category   : Home Cleaning
+      Subcategory: Deep Cleaning
+      Price      : ₹3,999 (MRP ₹5,499, 27% off)
+      Duration   : 6–8 hrs
+      Rating     : 4.6 / 5 | Available
+      Description: Clear fine dust, cement film and paint spots after renovation.
+
+[048] Chimney degreasing
+      Service ID : srv_clean_016
+      Category   : Home Cleaning
+      Subcategory: Appliance Cleaning
+      Price      : ₹799 (MRP ₹1,099, 27% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.7 / 5 | Available
+      Description: Remove heavy kitchen grease and restore chimney airflow.
+
+------------------------------------------------------------------------------------
+CATEGORY 4 OF 9: APPLIANCE REPAIR — 22 SERVICES
+------------------------------------------------------------------------------------
+
+[049] AC service
+      Service ID : srv_appl_001
+      Category   : Appliance Repair
+      Subcategory: Air Conditioners
+      Price      : ₹499 (MRP ₹699, 29% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: Filter, coil and drain cleaning to restore cooling performance.
+
+[050] AC repair
+      Service ID : srv_appl_002
+      Category   : Appliance Repair
+      Subcategory: Air Conditioners
+      Price      : ₹599 (MRP ₹899, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.5 / 5 | Popular | Available
+      Description: Diagnosis and repair for cooling, noise and water leakage issues.
+
+[051] Refrigerator repair
+      Service ID : srv_appl_003
+      Category   : Appliance Repair
+      Subcategory: Refrigerators
+      Price      : ₹399 (MRP ₹599, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.6 / 5 | Popular | Available
+      Description: Fix cooling, frosting, noise and door-seal problems.
+
+[052] Washing machine repair
+      Service ID : srv_appl_004
+      Category   : Appliance Repair
+      Subcategory: Washing Machines
+      Price      : ₹399 (MRP ₹599, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.7 / 5 | Available
+      Description: Repair drain, spin, noise and control panel faults.
+
+[053] TV repair
+      Service ID : srv_appl_005
+      Category   : Appliance Repair
+      Subcategory: Televisions
+      Price      : ₹499 (MRP ₹799, 38% off)
+      Duration   : 1–3 hrs
+      Rating     : 4.8 / 5 | Available
+      Description: In-home diagnosis of display, sound and power issues.
+
+[054] Geyser repair
+      Service ID : srv_appl_006
+      Category   : Appliance Repair
+      Subcategory: Water Heaters
+      Price      : ₹349 (MRP ₹499, 30% off)
+      Duration   : 45–90 min
+      Rating     : 4.9 / 5 | Available
+      Description: Fix heating, leakage and thermostat problems in electric geysers.
+
+[055] Microwave repair
+      Service ID : srv_appl_007
+      Category   : Appliance Repair
+      Subcategory: Kitchen Appliances
+      Price      : ₹399 (MRP ₹649, 39% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.4 / 5 | Available
+      Description: Troubleshoot heating, turntable and control faults.
+
+[056] Mixer grinder repair
+      Service ID : srv_appl_008
+      Category   : Appliance Repair
+      Subcategory: Kitchen Appliances
+      Price      : ₹249 (MRP ₹399, 38% off)
+      Duration   : 30–60 min
+      Rating     : 4.5 / 5 | Popular | Available
+      Description: Repair motors, couplers and switches in mixer grinders.
+
+[057] Cooler repair
+      Service ID : srv_appl_009
+      Category   : Appliance Repair
+      Subcategory: Cooling Appliances
+      Price      : ₹349 (MRP ₹499, 30% off)
+      Duration   : 45–90 min
+      Rating     : 4.6 / 5 | Available
+      Description: Fix pump, fan motor and cooling-pad issues.
+
+[058] Chimney repair
+      Service ID : srv_appl_010
+      Category   : Appliance Repair
+      Subcategory: Kitchen Appliances
+      Price      : ₹549 (MRP ₹799, 31% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.7 / 5 | Available
+      Description: Diagnose motor, suction and electrical faults.
+
+[059] Water purifier repair
+      Service ID : srv_appl_011
+      Category   : Appliance Repair
+      Subcategory: Water Purifiers
+      Price      : ₹349 (MRP ₹549, 36% off)
+      Duration   : 45–90 min
+      Rating     : 4.8 / 5 | Popular | Available
+      Description: Repair pumping, leakage and purification performance issues.
+
+[060] Induction cooktop repair
+      Service ID : srv_appl_012
+      Category   : Appliance Repair
+      Subcategory: Kitchen Appliances
+      Price      : ₹349 (MRP ₹549, 36% off)
+      Duration   : 45–90 min
+      Rating     : 4.9 / 5 | Available
+      Description: Repair heating, sensor and power faults in induction cooktops.
+
+[061] Electric kettle repair
+      Service ID : srv_appl_013
+      Category   : Appliance Repair
+      Subcategory: Kitchen Appliances
+      Price      : ₹199 (MRP ₹299, 33% off)
+      Duration   : 30–45 min
+      Rating     : 4.4 / 5 | Available
+      Description: Check heating element and auto-cutoff safety.
+
+[062] Refrigerator gas refill
+      Service ID : srv_appl_014
+      Category   : Appliance Repair
+      Subcategory: Refrigerators
+      Price      : ₹1,799 (MRP ₹2,499, 28% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.5 / 5 | Available
+      Description: Leak test, vacuum and refrigerant refill for supported models.
+
+[063] Washing machine installation
+      Service ID : srv_appl_015
+      Category   : Appliance Repair
+      Subcategory: Washing Machines
+      Price      : ₹399 (MRP ₹599, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.6 / 5 | Available
+      Description: Level, connect and test a top-load or front-load machine.
+
+[064] AC gas refill
+      Service ID : srv_appl_016
+      Category   : Appliance Repair
+      Subcategory: Air Conditioners
+      Price      : ₹2,199 (MRP ₹2,999, 27% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.7 / 5 | Available
+      Description: Leak check and refrigerant top-up for split or window ACs.
+
+[065] Microwave installation
+      Service ID : srv_appl_017
+      Category   : Appliance Repair
+      Subcategory: Kitchen Appliances
+      Price      : ₹399 (MRP ₹599, 33% off)
+      Duration   : 45–90 min
+      Rating     : 4.8 / 5 | Available
+      Description: Install or unbox-test a countertop microwave safely.
+
+[066] Chimney installation
+      Service ID : srv_appl_018
+      Category   : Appliance Repair
+      Subcategory: Kitchen Appliances
+      Price      : ₹899 (MRP ₹1,299, 31% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.9 / 5 | Available
+      Description: Mount a kitchen chimney and connect the exhaust duct.
+
+[067] Television wall-mount installation
+      Service ID : srv_appl_019
+      Category   : Appliance Repair
+      Subcategory: Televisions
+      Price      : ₹599 (MRP ₹899, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.4 / 5 | Available
+      Description: Secure wall mounting with levelling and cable tidy-up.
+
+[068] Split AC installation
+      Service ID : srv_appl_020
+      Category   : Appliance Repair
+      Subcategory: Air Conditioners
+      Price      : ₹1,499 (MRP ₹1,999, 25% off)
+      Duration   : 3–4 hrs
+      Rating     : 4.5 / 5 | Available
+      Description: Standard indoor and outdoor unit installation with testing.
+
+[069] Air cooler installation
+      Service ID : srv_appl_021
+      Category   : Appliance Repair
+      Subcategory: Cooling Appliances
+      Price      : ₹349 (MRP ₹499, 30% off)
+      Duration   : 45–90 min
+      Rating     : 4.6 / 5 | Available
+      Description: Assembly, fan alignment and basic cooling check.
+
+[070] Inverter and battery setup
+      Service ID : srv_appl_022
+      Category   : Appliance Repair
+      Subcategory: Power Backup
+      Price      : ₹999 (MRP ₹1,499, 33% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.7 / 5 | Available
+      Description: Connect your inverter and battery for backup power.
+
+------------------------------------------------------------------------------------
+CATEGORY 5 OF 9: CARPENTRY — 16 SERVICES
+------------------------------------------------------------------------------------
+
+[071] Furniture repair
+      Service ID : srv_carp_001
+      Category   : Carpentry
+      Subcategory: Furniture Repair
+      Price      : ₹249 (MRP ₹399, 38% off)
+      Duration   : 45–90 min
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: Repair loose joints, legs and everyday furniture damage.
+
+[072] Door repair
+      Service ID : srv_carp_002
+      Category   : Carpentry
+      Subcategory: Doors & Locks
+      Price      : ₹299 (MRP ₹449, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.5 / 5 | Popular | Available
+      Description: Fix squeaky, jammed or misaligned wooden doors.
+
+[073] Wardrobe repair
+      Service ID : srv_carp_003
+      Category   : Carpentry
+      Subcategory: Wardrobes
+      Price      : ₹399 (MRP ₹599, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.6 / 5 | Popular | Available
+      Description: Repair channels, hinges, doors and internal fittings.
+
+[074] Lock installation
+      Service ID : srv_carp_004
+      Category   : Carpentry
+      Subcategory: Doors & Locks
+      Price      : ₹299 (MRP ₹449, 33% off)
+      Duration   : 45–90 min
+      Rating     : 4.7 / 5 | Popular | Available
+      Description: Install or replace a door lock with precise fitting.
+
+[075] Furniture assembly
+      Service ID : srv_carp_005
+      Category   : Carpentry
+      Subcategory: Assembly
+      Price      : ₹399 (MRP ₹649, 39% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.8 / 5 | Available
+      Description: Assemble flat-pack chairs, tables, cots and storage units.
+
+[076] Wooden shelf installation
+      Service ID : srv_carp_006
+      Category   : Carpentry
+      Subcategory: Storage & Shelves
+      Price      : ₹349 (MRP ₹549, 36% off)
+      Duration   : 45–90 min
+      Rating     : 4.9 / 5 | Available
+      Description: Install a wall shelf with secure anchoring and levelling.
+
+[077] Bed repair
+      Service ID : srv_carp_007
+      Category   : Carpentry
+      Subcategory: Furniture Repair
+      Price      : ₹449 (MRP ₹699, 36% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.4 / 5 | Available
+      Description: Strengthen beds, fix squeaks and replace damaged supports.
+
+[078] Cabinet repair
+      Service ID : srv_carp_008
+      Category   : Carpentry
+      Subcategory: Storage & Shelves
+      Price      : ₹299 (MRP ₹499, 40% off)
+      Duration   : 45–90 min
+      Rating     : 4.5 / 5 | Available
+      Description: Adjust hinges, repair drawers and align cabinet doors.
+
+[079] Door lock replacement
+      Service ID : srv_carp_009
+      Category   : Carpentry
+      Subcategory: Doors & Locks
+      Price      : ₹349 (MRP ₹549, 36% off)
+      Duration   : 45–90 min
+      Rating     : 4.6 / 5 | Available
+      Description: Upgrade to a new lock with a neat, secure finish.
+
+[080] Table repair
+      Service ID : srv_carp_010
+      Category   : Carpentry
+      Subcategory: Furniture Repair
+      Price      : ₹249 (MRP ₹399, 38% off)
+      Duration   : 45–60 min
+      Rating     : 4.7 / 5 | Available
+      Description: Fix wobbly tables, edge damage and loose hardware.
+
+[081] Chair repair
+      Service ID : srv_carp_011
+      Category   : Carpentry
+      Subcategory: Furniture Repair
+      Price      : ₹199 (MRP ₹299, 33% off)
+      Duration   : 30–60 min
+      Rating     : 4.8 / 5 | Available
+      Description: Repair one chair's frame, joints or seating support.
+
+[082] Drawer channel replacement
+      Service ID : srv_carp_012
+      Category   : Carpentry
+      Subcategory: Storage & Shelves
+      Price      : ₹349 (MRP ₹499, 30% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.9 / 5 | Available
+      Description: Replace worn drawer runners for smooth movement.
+
+[083] Modular kitchen repair
+      Service ID : srv_carp_013
+      Category   : Carpentry
+      Subcategory: Modular Kitchen
+      Price      : ₹799 (MRP ₹1,199, 33% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.4 / 5 | Available
+      Description: Fix hinges, drawers and laminate edges in modular units.
+
+[084] Window repair
+      Service ID : srv_carp_014
+      Category   : Carpentry
+      Subcategory: Doors & Locks
+      Price      : ₹349 (MRP ₹599, 42% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.5 / 5 | Available
+      Description: Adjust, seal or repair wooden window frames and shutters.
+
+[085] Wooden polish
+      Service ID : srv_carp_015
+      Category   : Carpentry
+      Subcategory: Finishing
+      Price      : ₹699 (MRP ₹999, 30% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.6 / 5 | Available
+      Description: Refresh one furniture piece with a clean hand polish.
+
+[086] Curtain rod installation
+      Service ID : srv_carp_016
+      Category   : Carpentry
+      Subcategory: Installation
+      Price      : ₹349 (MRP ₹499, 30% off)
+      Duration   : 45–90 min
+      Rating     : 4.7 / 5 | Available
+      Description: Install a curtain rod with secure wall plugs and alignment.
+
+------------------------------------------------------------------------------------
+CATEGORY 6 OF 9: PAINTING & WATERPROOFING — 12 SERVICES
+------------------------------------------------------------------------------------
+
+[087] Single room painting
+      Service ID : srv_paint_001
+      Category   : Painting & Waterproofing
+      Subcategory: Interior Painting
+      Price      : ₹2,499 (MRP ₹3,499, 29% off)
+      Duration   : 6–8 hrs
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: A fresh two-coat emulsion finish for one standard room.
+
+[088] Full home painting
+      Service ID : srv_paint_002
+      Category   : Painting & Waterproofing
+      Subcategory: Interior Painting
+      Price      : ₹14,999 (MRP ₹19,999, 25% off)
+      Duration   : 4–6 days
+      Rating     : 4.5 / 5 | Popular | Available
+      Description: Complete interior repainting with surface preparation for a 2BHK.
+
+[089] Exterior wall painting
+      Service ID : srv_paint_003
+      Category   : Painting & Waterproofing
+      Subcategory: Exterior Painting
+      Price      : ₹5,999 (MRP ₹8,499, 29% off)
+      Duration   : 2–4 days
+      Rating     : 4.6 / 5 | Available
+      Description: Weather-resistant exterior paint for a standard house facade.
+
+[090] Wall putty
+      Service ID : srv_paint_004
+      Category   : Painting & Waterproofing
+      Subcategory: Surface Preparation
+      Price      : ₹1,499 (MRP ₹1,999, 25% off)
+      Duration   : 1–2 days
+      Rating     : 4.7 / 5 | Available
+      Description: Smooth wall preparation for a clean, long-lasting finish.
+
+[091] Wood polish
+      Service ID : srv_paint_005
+      Category   : Painting & Waterproofing
+      Subcategory: Wood Finishing
+      Price      : ₹1,299 (MRP ₹1,799, 28% off)
+      Duration   : 1–2 days
+      Rating     : 4.8 / 5 | Available
+      Description: Restore the finish of doors, furniture or trim.
+
+[092] Metal grill painting
+      Service ID : srv_paint_006
+      Category   : Painting & Waterproofing
+      Subcategory: Exterior Painting
+      Price      : ₹799 (MRP ₹1,199, 33% off)
+      Duration   : 1–2 days
+      Rating     : 4.9 / 5 | Available
+      Description: Rust treatment and protective paint for window and balcony grills.
+
+[093] Terrace waterproofing
+      Service ID : srv_paint_007
+      Category   : Painting & Waterproofing
+      Subcategory: Waterproofing
+      Price      : ₹4,999 (MRP ₹7,499, 33% off)
+      Duration   : 2–4 days
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: Seal a standard terrace and reduce seepage during monsoon.
+
+[094] Bathroom waterproofing
+      Service ID : srv_paint_008
+      Category   : Painting & Waterproofing
+      Subcategory: Waterproofing
+      Price      : ₹2,999 (MRP ₹4,499, 33% off)
+      Duration   : 2–3 days
+      Rating     : 4.5 / 5 | Available
+      Description: Targeted treatment for damp walls, seepage and tile gaps.
+
+[095] Wall crack filling
+      Service ID : srv_paint_009
+      Category   : Painting & Waterproofing
+      Subcategory: Surface Preparation
+      Price      : ₹999 (MRP ₹1,499, 33% off)
+      Duration   : 1–2 days
+      Rating     : 4.6 / 5 | Available
+      Description: Fill hairline cracks and prepare walls for painting.
+
+[096] Damp proofing
+      Service ID : srv_paint_010
+      Category   : Painting & Waterproofing
+      Subcategory: Waterproofing
+      Price      : ₹2,499 (MRP ₹3,499, 29% off)
+      Duration   : 2–3 days
+      Rating     : 4.7 / 5 | Popular | Available
+      Description: Reduce moisture ingress on affected interior walls.
+
+[097] Texture painting
+      Service ID : srv_paint_011
+      Category   : Painting & Waterproofing
+      Subcategory: Interior Painting
+      Price      : ₹1,999 (MRP ₹2,999, 33% off)
+      Duration   : 2–3 days
+      Rating     : 4.8 / 5 | Available
+      Description: Add a feature wall with a subtle textured finish.
+
+[098] Waterproof coating
+      Service ID : srv_paint_012
+      Category   : Painting & Waterproofing
+      Subcategory: Waterproofing
+      Price      : ₹3,499 (MRP ₹4,999, 30% off)
+      Duration   : 2–3 days
+      Rating     : 4.9 / 5 | Available
+      Description: Protective coating for parapets, balconies and exposed walls.
+
+------------------------------------------------------------------------------------
+CATEGORY 7 OF 9: PEST CONTROL — 11 SERVICES
+------------------------------------------------------------------------------------
+
+[099] General pest control
+      Service ID : srv_pest_001
+      Category   : Pest Control
+      Subcategory: General Treatment
+      Price      : ₹799 (MRP ₹1,199, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: A broad home treatment for common crawling insects.
+
+[100] Cockroach control
+      Service ID : srv_pest_002
+      Category   : Pest Control
+      Subcategory: Crawling Insects
+      Price      : ₹599 (MRP ₹849, 29% off)
+      Duration   : 45–90 min
+      Rating     : 4.5 / 5 | Popular | Available
+      Description: Targeted gel and spray treatment for kitchens and bathrooms.
+
+[101] Termite treatment
+      Service ID : srv_pest_003
+      Category   : Pest Control
+      Subcategory: Wood Destroying
+      Price      : ₹2,499 (MRP ₹3,499, 29% off)
+      Duration   : 2–4 hrs
+      Rating     : 4.6 / 5 | Popular | Available
+      Description: Protect furniture and wooden structures from termite damage.
+
+[102] Bed bug treatment
+      Service ID : srv_pest_004
+      Category   : Pest Control
+      Subcategory: Crawling Insects
+      Price      : ₹1,499 (MRP ₹1,999, 25% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.7 / 5 | Available
+      Description: Deep treatment of mattresses, beds and affected rooms.
+
+[103] Mosquito control
+      Service ID : srv_pest_005
+      Category   : Pest Control
+      Subcategory: Flying Insects
+      Price      : ₹899 (MRP ₹1,299, 31% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.8 / 5 | Available
+      Description: Reduce mosquito breeding and resting spots around the home.
+
+[104] Rodent control
+      Service ID : srv_pest_006
+      Category   : Pest Control
+      Subcategory: Rodents
+      Price      : ₹749 (MRP ₹1,099, 32% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.9 / 5 | Available
+      Description: Safe bait placement and entry-point advice for rats and mice.
+
+[105] Ant control
+      Service ID : srv_pest_007
+      Category   : Pest Control
+      Subcategory: Crawling Insects
+      Price      : ₹499 (MRP ₹699, 29% off)
+      Duration   : 45–60 min
+      Rating     : 4.4 / 5 | Available
+      Description: Treat trails and nesting areas for long-lasting relief.
+
+[106] Lizard control
+      Service ID : srv_pest_008
+      Category   : Pest Control
+      Subcategory: Crawling Insects
+      Price      : ₹599 (MRP ₹849, 29% off)
+      Duration   : 45–90 min
+      Rating     : 4.5 / 5 | Available
+      Description: Reduce lizard activity using pet-safe targeted treatment.
+
+[107] Wood borer treatment
+      Service ID : srv_pest_009
+      Category   : Pest Control
+      Subcategory: Wood Destroying
+      Price      : ₹1,999 (MRP ₹2,799, 29% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.6 / 5 | Available
+      Description: Treatment for furniture and woodwork affected by borers.
+
+[108] Commercial pest control
+      Service ID : srv_pest_010
+      Category   : Pest Control
+      Subcategory: Commercial
+      Price      : ₹3,999 (MRP ₹5,499, 27% off)
+      Duration   : 3–5 hrs
+      Rating     : 4.7 / 5 | Available
+      Description: Scheduled treatment for shops, offices and small warehouses.
+
+[109] Pest inspection
+      Service ID : srv_pest_011
+      Category   : Pest Control
+      Subcategory: Inspection
+      Price      : ₹299 (MRP ₹399, 25% off)
+      Duration   : 30–45 min
+      Rating     : 4.8 / 5 | Available
+      Description: On-site assessment with a treatment quote based on findings.
+
+------------------------------------------------------------------------------------
+CATEGORY 8 OF 9: HOME MAINTENANCE — 12 SERVICES
+------------------------------------------------------------------------------------
+
+[110] Handyman visit
+      Service ID : srv_maint_001
+      Category   : Home Maintenance
+      Subcategory: Handyman
+      Price      : ₹199 (MRP ₹299, 33% off)
+      Duration   : 30–60 min
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: One skilled handyman for a quick small job at home.
+
+[111] Wall hanging
+      Service ID : srv_maint_002
+      Category   : Home Maintenance
+      Subcategory: Mounting
+      Price      : ₹199 (MRP ₹299, 33% off)
+      Duration   : 30–45 min
+      Rating     : 4.5 / 5 | Popular | Available
+      Description: Hang a mirrored or framed piece securely and level.
+
+[112] Mirror installation
+      Service ID : srv_maint_003
+      Category   : Home Maintenance
+      Subcategory: Mounting
+      Price      : ₹349 (MRP ₹499, 30% off)
+      Duration   : 45–90 min
+      Rating     : 4.6 / 5 | Available
+      Description: Install a wall mirror with the right anchors and alignment.
+
+[113] Curtain installation
+      Service ID : srv_maint_004
+      Category   : Home Maintenance
+      Subcategory: Mounting
+      Price      : ₹299 (MRP ₹449, 33% off)
+      Duration   : 45–60 min
+      Rating     : 4.7 / 5 | Available
+      Description: Fit curtains or blinds on an existing or new rod.
+
+[114] Door adjustment
+      Service ID : srv_maint_005
+      Category   : Home Maintenance
+      Subcategory: Repairs
+      Price      : ₹249 (MRP ₹399, 38% off)
+      Duration   : 30–60 min
+      Rating     : 4.8 / 5 | Available
+      Description: Fix door rubbing, latches and closing alignment.
+
+[115] Wall drilling
+      Service ID : srv_maint_006
+      Category   : Home Maintenance
+      Subcategory: Handyman
+      Price      : ₹149 (MRP ₹249, 40% off)
+      Duration   : 15–30 min
+      Rating     : 4.9 / 5 | Available
+      Description: Precise drilling for a fixture or wall accessory.
+
+[116] Tile repair
+      Service ID : srv_maint_007
+      Category   : Home Maintenance
+      Subcategory: Repairs
+      Price      : ₹449 (MRP ₹699, 36% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.4 / 5 | Available
+      Description: Replace loose or damaged accessible floor/wall tiles.
+
+[117] Grout cleaning
+      Service ID : srv_maint_008
+      Category   : Home Maintenance
+      Subcategory: Bathroom & Kitchen
+      Price      : ₹399 (MRP ₹599, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.5 / 5 | Popular | Available
+      Description: Refresh grimy grout lines in a bath or kitchen area.
+
+[118] Silicone sealing
+      Service ID : srv_maint_009
+      Category   : Home Maintenance
+      Subcategory: Bathroom & Kitchen
+      Price      : ₹349 (MRP ₹499, 30% off)
+      Duration   : 45–90 min
+      Rating     : 4.6 / 5 | Available
+      Description: Seal gaps around sinks, showers and counters.
+
+[119] Roof repair
+      Service ID : srv_maint_010
+      Category   : Home Maintenance
+      Subcategory: Structural
+      Price      : ₹1,499 (MRP ₹2,199, 32% off)
+      Duration   : 2–4 hrs
+      Rating     : 4.7 / 5 | Available
+      Description: Minor roof leak diagnosis and repair for accessible areas.
+
+[120] Gate repair
+      Service ID : srv_maint_011
+      Category   : Home Maintenance
+      Subcategory: Repairs
+      Price      : ₹499 (MRP ₹749, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.8 / 5 | Available
+      Description: Align, lubricate or repair a residential gate.
+
+[121] General home inspection
+      Service ID : srv_maint_012
+      Category   : Home Maintenance
+      Subcategory: Inspection
+      Price      : ₹999 (MRP ₹1,399, 29% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.9 / 5 | Popular | Available
+      Description: A practical 25-point check of home maintenance issues.
+
+------------------------------------------------------------------------------------
+CATEGORY 9 OF 9: HOME INSTALLATION SERVICES — 12 SERVICES
+------------------------------------------------------------------------------------
+
+[122] TV wall-mount installation
+      Service ID : srv_install_001
+      Category   : Home Installation Services
+      Subcategory: Entertainment
+      Price      : ₹699 (MRP ₹999, 30% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.4 / 5 | Popular | Available
+      Description: Secure TV mounting with levelling and cable management.
+
+[123] Split AC installation & demo
+      Service ID : srv_install_002
+      Category   : Home Installation Services
+      Subcategory: Cooling
+      Price      : ₹1,699 (MRP ₹2,299, 26% off)
+      Duration   : 3–4 hrs
+      Rating     : 4.5 / 5 | Available
+      Description: Complete indoor/outdoor split AC setup and usage demo.
+
+[124] Geyser installation
+      Service ID : srv_install_003
+      Category   : Home Installation Services
+      Subcategory: Bathroom
+      Price      : ₹599 (MRP ₹849, 29% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.6 / 5 | Available
+      Description: Mount and connect a storage or instant geyser.
+
+[125] Water purifier installation
+      Service ID : srv_install_004
+      Category   : Home Installation Services
+      Subcategory: Kitchen
+      Price      : ₹499 (MRP ₹749, 33% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.7 / 5 | Popular | Available
+      Description: Install a wall-mounted RO or UV purifier and test output.
+
+[126] Washing machine setup
+      Service ID : srv_install_005
+      Category   : Home Installation Services
+      Subcategory: Laundry
+      Price      : ₹449 (MRP ₹649, 31% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.8 / 5 | Available
+      Description: Connect inlet, drain and levelling for a new machine.
+
+[127] Kitchen chimney installation
+      Service ID : srv_install_006
+      Category   : Home Installation Services
+      Subcategory: Kitchen
+      Price      : ₹999 (MRP ₹1,499, 33% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.9 / 5 | Available
+      Description: Mount chimney with duct or filter setup and test suction.
+
+[128] Microwave wall-mount setup
+      Service ID : srv_install_007
+      Category   : Home Installation Services
+      Subcategory: Kitchen
+      Price      : ₹599 (MRP ₹849, 29% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.4 / 5 | Available
+      Description: Safely mount and test a wall-mountable microwave.
+
+[129] Air cooler setup
+      Service ID : srv_install_008
+      Category   : Home Installation Services
+      Subcategory: Cooling
+      Price      : ₹399 (MRP ₹549, 27% off)
+      Duration   : 1–2 hrs
+      Rating     : 4.5 / 5 | Available
+      Description: Assemble and position a room air cooler for best airflow.
+
+[130] Inverter & battery installation
+      Service ID : srv_install_009
+      Category   : Home Installation Services
+      Subcategory: Power Backup
+      Price      : ₹1,099 (MRP ₹1,599, 31% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.6 / 5 | Available
+      Description: Install backup power with correct wiring and test load.
+
+[131] Smart doorbell setup
+      Service ID : srv_install_010
+      Category   : Home Installation Services
+      Subcategory: Smart Home
+      Price      : ₹399 (MRP ₹599, 33% off)
+      Duration   : 45–90 min
+      Rating     : 4.7 / 5 | Available
+      Description: Mount, pair and test a smart doorbell at your entrance.
+
+[132] Home theatre setup
+      Service ID : srv_install_011
+      Category   : Home Installation Services
+      Subcategory: Entertainment
+      Price      : ₹1,299 (MRP ₹1,899, 32% off)
+      Duration   : 2–3 hrs
+      Rating     : 4.8 / 5 | Available
+      Description: Connect speakers, HDMI inputs and basic audio calibration.
+
+[133] Ceiling fan mounting
+      Service ID : srv_install_012
+      Category   : Home Installation Services
+      Subcategory: Cooling
+      Price      : ₹399 (MRP ₹549, 27% off)
+      Duration   : 45–90 min
+      Rating     : 4.9 / 5 | Available
+      Description: Secure mounting for a ceiling fan in a new point.
+
+------------------------------------------------------------------------------------
+5. STAFF HIRING MODULE
+------------------------------------------------------------------------------------
+The application also includes a dedicated shop-staff hiring marketplace.
+Seed data includes 34 worker profiles across the following 16 roles:
+
+  01. Shop Helper
+  02. Sales Assistant
+  03. Cashier
+  04. Storekeeper
+  05. Packing Assistant
+  06. Delivery Assistant
+  07. Inventory Assistant
+  08. Office Assistant
+  09. Computer Operator
+  10. Data Entry Operator
+  11. Receptionist
+  12. Restaurant Helper
+  13. Kitchen Assistant
+  14. Cleaning Staff
+  15. Security Guard
+  16. Warehouse Helper
+
+Hiring types available in the hiring form:
+  Hourly, Half-day, Full-day, Weekly, Monthly, Temporary, Part-time, Full-time
+
+Hiring request statuses:
+  Requested, Under Review, Accepted, Worker Assigned, Active, Completed, Cancelled
+
+------------------------------------------------------------------------------------
+6. BOOKING AND PAYMENT STATUSES
+------------------------------------------------------------------------------------
+Booking statuses:
+  Pending, Confirmed, Professional Assigned, On the Way, In Progress,
+  Completed, Cancelled
+
+Payment statuses:
+  Unpaid, Paid, Cancelled
+
+Payment rule:
+  Cash After Service is the only payment method. A booking can only be
+  marked as Paid after its booking status becomes Completed.
+
+------------------------------------------------------------------------------------
+7. DEMO DATA INCLUDED IN THE APPLICATION
+------------------------------------------------------------------------------------
+  Home service categories : 9
+  Services               : 133
+  Customers              : 20
+  Shop owners            : 10
+  Administrators         : 1
+  Service professionals  : 40
+  Shop workers           : 34
+  Bookings               : 86
+  Hiring requests        : 20
+  Reviews                : 150
+  Customer addresses     : 30
+  Promotional banners    : 5
+  FAQs                   : 20
+
+------------------------------------------------------------------------------------
+8. IMPORTANT NOTES
+------------------------------------------------------------------------------------
+• All names, phone numbers, shops, addresses, reviews and ratings are fictional
+  demonstration data.
+• The application stores records in the browser's LocalStorage. Data is not
+  shared between browsers, devices or users.
+• To reset all application data, sign in as the administrator and open
+  Admin > Settings > Reset demo data.
+• The application has no backend, no real authentication, no payment gateway
+  and no SMS or email service.
+• Service prices, durations, discounts and ratings are demo values and may be
+  edited from the administrator console.
+
+====================================================================================
+End of WorkSaathi login and service reference.
+====================================================================================

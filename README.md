@@ -534,6 +534,8 @@ Demo login buttons are available on the login page.
 | Shop Owner | `business@worksaathi.example` | `Demo@123` |
 | Administrator | `admin@worksaathi.example` | `Admin@123` |
 
+> A complete printable reference with all demo logins and the full 133-service catalogue is available in [`WorkSaathi_Login_and_Services_Details.txt`](./WorkSaathi_Login_and_Services_Details.txt).
+
 **Administrator console:** sign in as the administrator and open `/admin`.
 
 **Suggested demonstration path:**
